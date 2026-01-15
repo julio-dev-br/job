@@ -1,0 +1,37 @@
+PORTAL JOBS
+https://www.youtube.com/watch?v=Z_SOG82eRiE
+3:34:03 
+
+================== CLIENT ==================
+1-npm create vite@latest
+2-npm i react-router-dom
+3-npm i react-hot-toast
+4-npm i axios
+5-npm i framer-motion
+6-npm i lucide-react moment
+7-npm i tailwindcss @tailwindcss/vite
+
+================== API ==================
+1-npm init -y
+2-npm i express
+3-npm i bcryptjs
+4-npm i cors
+5-npm i dotenv
+6-npm i jsonwebtoken
+7-npm i mongoose
+8-npm i multer
+9-npm i nodemon --save-dev
+
+================== GIT ==================
+1- git init 
+2- git add .
+3- git commit -m "install react and tailwind"
+4- criar o repositório
+5- git remote add origin https://github.com/julio-dev-br/JCImob.git
+6- git branch -M main
+7- git push -u origin main
+
+====================== OBS ==================
+1- Gerando secret key 
+	->node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+	->bg-linear-to-r from-blue-600 to-purple-600
